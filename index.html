@@ -1,0 +1,242 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>K-On! — Музыкальный блог</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #faf9f8;
+            color: #1e1e1e;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem 2rem;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #eae7e5;
+            padding-bottom: 2rem;
+            margin-bottom: 2rem;
+        }
+
+            .header img {
+                width: 80px;
+                height: 80px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 3px solid #d4a5a5;
+                margin-bottom: 0.75rem;
+            }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            color: #2c3e4f;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #9e7b7b;
+            margin-top: 0.25rem;
+        }
+
+        .intro {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 1.5rem auto 0;
+            color: #4a4a4a;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+
+        .card {
+            background: #fefefe;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            border: 1px solid #ececec;
+        }
+
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 20px 25px -8px rgba(0,0,0,0.15);
+            }
+
+        .card-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 3px solid #d4a5a5;
+        }
+
+        .card-content {
+            padding: 1.5rem 1.2rem 1.8rem;
+        }
+
+        .card h2 {
+            font-size: 1.7rem;
+            font-weight: 600;
+            color: #2c3e4f;
+            margin-bottom: 1rem;
+            border-left: 6px solid #d4a5a5;
+            padding-left: 0.75rem;
+        }
+
+        .card p {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+            .card p strong {
+                font-weight: 600;
+                color: #9e7b7b;
+                width: 100px;
+                display: inline-block;
+            }
+
+        .fact {
+            background: #f1edea;
+            border-radius: 16px;
+            padding: 1.8rem 2rem;
+            margin: 2.5rem 0 1.5rem;
+            font-style: normal;
+            border-left: 6px solid #d4a5a5;
+        }
+
+            .fact p {
+                font-size: 1.2rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .fact .signature {
+                font-weight: 500;
+                color: #5f4b4b;
+                margin-top: 0.75rem;
+                text-align: right;
+            }
+
+        footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eae7e5;
+            font-size: 0.9rem;
+            color: #6b6b6b;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="img/tea_cup.jpg" alt="чашка чая">
+            <h1>K-On! · けいおん!</h1>
+            <div class="subhead">Клуб лёгкой музыки старшей школы</div>
+            <p class="intro">
+                Документальная (нет) ретроспектива самого сладкого музыкального аниме.
+                Здесь только факты, только хардкор и немного мёда.
+            </p>
+        </div>
+
+        <!-- Сетка из четырёх карточек (как просил) -->
+        <div class="grid">
+            <!-- Юи Хирасава -->
+            <div class="card">
+                <img class="card-img" src="img/yui.jpg" alt="Yui Hirasawa">
+                <div class="card-content">
+                    <h2>Yui Hirasawa</h2>
+                    <p><strong>Гитара</strong> Gibson Les Paul</p>
+                    <p><strong>Партия</strong> вокал, ритм</p>
+                    <p><strong>Особенность</strong> научилась играть за неделю «чтобы не бросить клуб»</p>
+                    <p><em>«Гитара — это мило… а ещё с неё можно есть пирожные?»</em></p>
+                </div>
+            </div>
+
+            <!-- Мио Акияма -->
+            <div class="card">
+                <img class="card-img" src="img/mio.jpg" alt="Mio Akiyama">
+                <div class="card-content">
+                    <h2>Mio Akiyama</h2>
+                    <p><strong>Бас-гитара</strong> Fender Jazz Bass</p>
+                    <p><strong>Партия</strong> ведущий вокал, бас</p>
+                    <p><strong>Особенность</strong> единственный адекватный человек в клубе (но паникует от страшилок)</p>
+                    <p><em>«Я согласна петь, только не заставляйте меня говорить тосты!»</em></p>
+                </div>
+            </div>
+
+            <!-- Рицу Таинака -->
+            <div class="card">
+                <img class="card-img" src="img/ritsu.jpg" alt="Ritsu Tainaka">
+                <div class="card-content">
+                    <h2>Ritsu Tainaka</h2>
+                    <p><strong>Ударные</strong> Yamaha Maple Custom</p>
+                    <p><strong>Должность</strong> президент клуба</p>
+                    <p><strong>Особенность</strong> придумывает дикие названия песен и постоянно дразнит Мио</p>
+                    <p><em>«Президент — это звучит гордо! Можно ничего не делать и командовать!»</em></p>
+                </div>
+            </div>
+
+            <!-- Цумуги Котобуки -->
+            <div class="card">
+                <img class="card-img" src="img/tsumugi.jpg" alt="Tsumugi Kotobuki">
+                <div class="card-content">
+                    <h2>Tsumugi Kotobuki</h2>
+                    <p><strong>Клавиши</strong> Korg Triton Extreme</p>
+                    <p><strong>Хобби</strong> приносить в клуб дорогой чай и сладости</p>
+                    <p><strong>Особенность</strong> дочь миллиардеров, но мечтает о «простой жизни»</p>
+                    <p><em>«Бедность — это когда в доме всего три сорта чая?»</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Блок с приколом (но подан серьёзно) -->
+        <div class="fact">
+            <p>🎸 <strong>Научное наблюдение:</strong> За всё время показа участницы клуба провели около 47 чаепитий и 2,5 полноценных репетиций. Тем не менее они стали легендой школьного фестиваля.</p>
+            <p>🍰 <strong>Экономический парадокс:</strong> Цумуги оплачивает 90% всех сладостей. Остальные 10% спонсирует Сава-тян (под угрозой увольнения).</p>
+            <div class="signature">— Комитет по изучению лёгкой музыки, 2026</div>
+        </div>
+
+        <!-- Адзуса в виде дополнительного упоминания (без картинки, раз нужно 4) -->
+        <p align="center" style="font-size: 1.1rem; margin: 1.8rem 0 0.5rem;">
+            ⚡ Также в составе: <strong>Azusa Nakano</strong> (гитара, ритм-секция, кошачьи аксессуары). Присоединилась позже, чтобы привнести дисциплину. Провалилась.
+        </p>
+
+        <footer>
+            HTT — Hokago Tea Time · Все права на чай защищены · Блог создан в образовательных целях (практическая работа №6)
+        </footer>
+    </div>
+</body>
+</html>
